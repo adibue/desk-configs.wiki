@@ -4,10 +4,8 @@ Basically a KB that applies to [NixOS](https://nixos.org/) and most likely every
 
 ## Basic configuration
 
-The configuration is defined in `/etc/nixos/configuration.nix`.
-
-To apply changes, run `sudo nixos-rebuild switch` afterwards.
-
+The configuration is defined in `/etc/nixos/configuration.nix`.  
+To apply changes, run `sudo nixos-rebuild switch` afterwards.  
 For GLF OS, `glf-switch` is another way to apply changes.
 
 ### Setting a hostname
